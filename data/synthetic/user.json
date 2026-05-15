@@ -1,0 +1,16 @@
+{
+  "user_id": 900001,
+  "display_name": "Alex (synthetic)",
+  "engagement_history": [
+    {"post_id": 1001, "author_id": 2001, "action": "favorite", "topic": "ml"},
+    {"post_id": 1002, "author_id": 2002, "action": "repost", "topic": "sports"},
+    {"post_id": 1003, "author_id": 2003, "action": "reply", "topic": "tech"},
+    {"post_id": 1004, "author_id": 2001, "action": "dwell", "topic": "ml"},
+    {"post_id": 1005, "author_id": 2004, "action": "favorite", "topic": "data"}
+  ],
+  "following_author_ids": [2001, 2002, 2005],
+  "muted_keywords": ["crypto scam"],
+  "blocked_author_ids": [2099],
+  "seen_post_ids": [5008],
+  "served_post_ids": [5009]
+}

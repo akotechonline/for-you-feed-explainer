@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.streamlit/
+.DS_Store
+
+# Upstream clone — install separately (see README)
+x-algorithm/
+
+# Large ML artifacts
+*.npz
+phoenix-artifacts/
