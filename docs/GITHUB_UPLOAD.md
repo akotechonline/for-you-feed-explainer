@@ -1,23 +1,34 @@
-# Push to GitHub (one-time setup)
+# Put this on GitHub
 
-GitHub CLI is installed but **not logged in** on this machine. Run these commands in PowerShell:
+Everything is committed locally. You just need to log in and push once.
+
+### Step 1 — Open PowerShell in this folder
 
 ```powershell
 cd "c:\Users\Don Rashy\Desktop\XAlgorithms"
-
-# 1. Log in (browser will open)
-gh auth login
-
-# 2. Create public repo and push (suggested name)
-gh repo create for-you-feed-explainer --public --source=. --remote=origin --push --description "Interactive demo of X's open-source For You feed scoring (synthetic data)"
 ```
 
-Then update `README.md` clone URL and `docs/SOCIAL_THREAD.md` with your real username.
+### Step 2 — Log into GitHub (browser opens)
 
-**Suggested repo title (GitHub display name):**  
-`For You Feed Explainer Lab — X Algorithm Portfolio Demo`
+```powershell
+gh auth login
+```
 
-**Suggested repository name:** `for-you-feed-explainer`
+Pick GitHub.com → HTTPS → login in the browser.
 
-**Suggested topics (GitHub repo settings):**  
-`recommendation-systems`, `streamlit`, `machine-learning`, `portfolio`, `x-algorithm`, `ranking`, `data-science`
+### Step 3 — Create the repo and push
+
+```powershell
+gh repo create for-you-feed-explainer --public --source=. --remote=origin --push --description "A friendly demo of how X's open For You feed turns predictions into ranked posts (synthetic data)"
+```
+
+### Step 4 — Fix your links
+
+In `README.md` and `docs/SOCIAL_THREAD.md`, replace `YOUR_USERNAME` with your real GitHub username.
+
+On GitHub, set the repo **description** to something like:  
+*Interactive demo of X's open-source For You feed scoring — synthetic data, Streamlit UI.*
+
+**Suggested display title:** For You Feed Explainer Lab  
+
+**Tags to add:** `recommendation-systems`, `streamlit`, `machine-learning`, `portfolio`, `data-science`

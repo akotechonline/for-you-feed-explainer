@@ -1,117 +1,104 @@
-# Social thread draft (X / LinkedIn)
+# Social posts you can copy (X or LinkedIn)
 
-Copy-paste and attach screenshots from the Streamlit app.
+Take screenshots from the Streamlit app first, then paste each block as its own post. Replace `YOUR_USERNAME` with your GitHub handle.
 
 ---
 
-**Post 1 — Hook**
+### Post 1 — Hook
 
-X open-sourced the algorithm behind the For You feed.
+X open-sourced the code behind the For You feed.
 
-As a data scientist, I spent a weekend turning the Rust/Python serving code into something you can *see* — not just read.
+I spent a weekend turning it into something you can actually *play with* — fake users, fake posts, no real data.
 
-Here's what I built (synthetic data only) 🧵
+Here's what I learned 🧵
 
 GitHub: https://github.com/YOUR_USERNAME/for-you-feed-explainer
 
 ---
 
-**Post 2 — Architecture**
+### Post 2 — It's a pipeline, not one magic model
 
-The feed isn't one model. It's a pipeline:
+Your feed isn't sorted by a single "relevance" number. It's a chain:
 
-• **Thunder** → posts from people you follow (in-network)
-• **Phoenix retrieval** → ML discovery from a global corpus (out-of-network)
-• **Phoenix ranker** → Grok-based transformer predicts 15+ engagement types
-• **Home Mixer** → weights, diversity, filters, top-K
+• **Thunder** — posts from people you follow  
+• **Phoenix** — finds interesting posts from outside your network  
+• **A ranker** — guesses what you might do (like, repost, dwell, block…)  
+• **Home Mixer** — mixes those guesses into one score, spreads out repeat authors, filters junk  
 
-[Screenshot: Ranked feed tab showing Thunder vs Phoenix badges]
-
----
-
-**Post 3 — Multi-action scoring**
-
-There is no single "relevance" score.
-
-The ranker outputs P(like), P(repost), P(dwell), P(block), P(mute), and more.
-
-Final score = weighted sum of all predictions.
-
-Negative signals actively push content down.
-
-[Screenshot: Why this post? — contribution bar chart]
+[Screenshot: Ranked feed tab — green Thunder vs blue Phoenix labels]
 
 ---
 
-**Post 4 — Counterfactual**
+### Post 3 — Fifteen guesses, one score
 
-Product teams don't just train models — they tune weights.
+For each post the system asks: how likely is a like? A repost? Time spent reading? A block?
 
-I added sliders for dwell / repost / favorite weights.
+Each answer gets a weight. Add them up → that's the score.
 
-Move dwell up → video and long-read posts climb.
+Posts you'd probably block or mute pull the score *down*, not just up.
 
-Same model, different feed.
-
-[Screenshot: sidebar sliders + changed ranking]
+[Screenshot: "Why this post?" bar chart]
 
 ---
 
-**Post 5 — Author diversity**
+### Post 4 — Product knobs matter as much as the model
 
-Three posts from the same author won't all stay at the top.
+I added sliders for dwell, repost, and favorite weights.
 
-After sorting by score, each repeat author gets a decay multiplier:
+Crank up dwell → longer reads and video climb the feed.
 
-`score × ((1 - floor) × decay^position + floor)`
+Same predictions, different priorities. That's how feeds get tuned in practice.
 
-Same formula as `author_diversity_scorer.rs` in the open-source repo.
-
-[Screenshot: author diversity table / chart]
+[Screenshot: sidebar slider + feed order before/after]
 
 ---
 
-**Post 6 — Filter funnel**
+### Post 5 — Same author three times? Not all at the top.
 
-Ranking is the visible part. Filters do the silent work:
+After scoring, repeat authors get a small penalty: 1st post full score, 2nd a bit less, 3rd less again.
 
-duplicates, age, seen posts, blocked authors, muted keywords, spam/VF…
+So one viral account can't dominate your whole screen.
 
-In my synthetic demo, 4 posts never make it to scoring.
+[Screenshot: author diversity table for @ml_researcher]
+
+---
+
+### Post 6 — Half the job is what you never see
+
+Before ranking, the system drops duplicates, old posts, stuff you've already seen, blocked people, bad keywords, spam…
+
+In my demo, 4 fake posts never even get scored.
 
 [Screenshot: Filter funnel tab]
 
 ---
 
-**Post 7 — CTA**
+### Post 7 — Link + close
 
-Built with:
-• xai-org/x-algorithm (Apache 2.0)
-• Synthetic users & posts only
-• Streamlit explainer + Python reimplementation of weighted scoring
+Built from xai-org/x-algorithm (open source)  
++ my own Streamlit explainer and Python scoring demo  
++ 100% synthetic data  
 
-Repo: [your-repo-url]
+Repo: https://github.com/YOUR_USERNAME/for-you-feed-explainer
 
-If you're hiring for recsys / ML: this is how I translate production code into experiments.
-
-DM me or comment "explainer" for the notebook walkthrough.
+If you're hiring in recsys or ML: happy to walk through it.
 
 ---
 
-## 60-second demo script (Loom / screen recording)
+## 60-second video script
 
-1. (0:00) Open app → "Ranked feed" tab — point at Thunder vs Phoenix tags
-2. (0:15) Click post #1 → switch to "Why this post?" — scroll the contribution chart
-3. (0:30) Sidebar: bump **dwell weight multiplier** to 2.0 — show rank change
-4. (0:45) "Filter funnel" tab — scroll removed count
-5. (0:55) End on GitHub README URL
+1. **0:00** — Open app, **Ranked feed** tab. Point at Thunder vs Phoenix.  
+2. **0:15** — **Why this post?** — scroll the bar chart for one post.  
+3. **0:30** — Move **dwell** slider to 2×, show a post moving up.  
+4. **0:45** — **Filter funnel** — "four posts never made it here."  
+5. **0:55** — Show GitHub README URL.
 
 ---
 
-## Screenshot checklist
+## Screenshots to capture
 
-- [ ] Ranked feed with 7 posts and source badges
-- [ ] Why this post? bar chart (pick @sports_pulse or toxic post for contrast)
-- [ ] Counterfactual: before/after slider on dwell
-- [ ] Filter funnel bar chart
-- [ ] Author diversity table for @ml_researcher (3 posts)
+- [ ] Ranked feed (7 posts, source badges)  
+- [ ] Why this post? (pick the sports video or the "rage bait" post)  
+- [ ] Slider before/after on dwell  
+- [ ] Filter funnel chart  
+- [ ] Author diversity (@ml_researcher has 3 posts)
