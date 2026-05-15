@@ -27,7 +27,7 @@ This project turns those ideas into buttons and charts you can click through in 
 ## Run it locally (about 5 minutes)
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/for-you-feed-explainer.git
+git clone https://github.com/akotechonline/for-you-feed-explainer.git
 cd for-you-feed-explainer
 
 python -m venv .venv
@@ -146,6 +146,18 @@ More detail: [docs/PROJECT_ANALYSIS.md](docs/PROJECT_ANALYSIS.md)
 ## Sharing on X or LinkedIn
 
 Ready-made thread: [docs/SOCIAL_THREAD.md](docs/SOCIAL_THREAD.md)
+
+---
+
+## Author
+
+**Rasheed Akorede** ([@akotechonline](https://github.com/akotechonline))
+
+- GitHub: [github.com/akotechonline](https://github.com/akotechonline)
+- X: [@akotechonline](https://x.com/akotechonline)
+- Email: [akotechonline@gmail.com](mailto:akotechonline@gmail.com)
+
+Questions or feedback? Reach out on any of the above — same handle everywhere.
 
 ---
 

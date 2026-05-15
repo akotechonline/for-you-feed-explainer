@@ -14,7 +14,7 @@ cd "c:\Users\Don Rashy\Desktop\XAlgorithms"
 gh auth login
 ```
 
-Pick GitHub.com → HTTPS → login in the browser.
+Pick GitHub.com → HTTPS → login in the browser (account: **akotechonline**).
 
 ### Step 3 — Create the repo and push
 
@@ -22,13 +22,15 @@ Pick GitHub.com → HTTPS → login in the browser.
 gh repo create for-you-feed-explainer --public --source=. --remote=origin --push --description "A friendly demo of how X's open For You feed turns predictions into ranked posts (synthetic data)"
 ```
 
-### Step 4 — Fix your links
+Your repo will be: **https://github.com/akotechonline/for-you-feed-explainer**
 
-In `README.md` and `docs/SOCIAL_THREAD.md`, replace `YOUR_USERNAME` with your real GitHub username.
+### Step 4 — Polish on GitHub (optional)
 
-On GitHub, set the repo **description** to something like:  
+Set the repo **description** to something like:  
 *Interactive demo of X's open-source For You feed scoring — synthetic data, Streamlit UI.*
 
 **Suggested display title:** For You Feed Explainer Lab  
 
-**Tags to add:** `recommendation-systems`, `streamlit`, `machine-learning`, `portfolio`, `data-science`
+**Tags:** `recommendation-systems`, `streamlit`, `machine-learning`, `portfolio`, `data-science`
+
+Add your social links in the repo **About** section (website: `https://x.com/akotechonline`).

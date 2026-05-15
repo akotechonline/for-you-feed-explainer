@@ -196,6 +196,12 @@ with tab_funnel:
             st.write(f"- `{p.post_id}` — {p.removed_by_filter}: {p.text[:80]}…")
 
 st.sidebar.markdown("---")
+st.sidebar.caption(
+    "Built by [@akotechonline](https://x.com/akotechonline) · "
+    "[GitHub](https://github.com/akotechonline) · "
+    "[akotechonline@gmail.com](mailto:akotechonline@gmail.com)"
+)
+
 with st.expander("Action weights (demo defaults)"):
     st.json({k: ACTION_WEIGHTS[k] for k in sorted(ACTION_WEIGHTS)})
     st.caption(f"Positive: {', '.join(POSITIVE_ACTIONS[:5])}…")

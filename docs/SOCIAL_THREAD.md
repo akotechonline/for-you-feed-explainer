@@ -1,6 +1,6 @@
 # Social posts you can copy (X or LinkedIn)
 
-Take screenshots from the Streamlit app first, then paste each block as its own post. Replace `YOUR_USERNAME` with your GitHub handle.
+Take screenshots from the Streamlit app first, then paste each block as its own post.
 
 ---
 
@@ -12,7 +12,7 @@ I spent a weekend turning it into something you can actually *play with* — fak
 
 Here's what I learned 🧵
 
-GitHub: https://github.com/YOUR_USERNAME/for-you-feed-explainer
+GitHub: https://github.com/akotechonline/for-you-feed-explainer
 
 ---
 
@@ -79,7 +79,9 @@ Built from xai-org/x-algorithm (open source)
 + my own Streamlit explainer and Python scoring demo  
 + 100% synthetic data  
 
-Repo: https://github.com/YOUR_USERNAME/for-you-feed-explainer
+Repo: https://github.com/akotechonline/for-you-feed-explainer
+
+Built by @akotechonline — questions welcome (DM or akotechonline@gmail.com).
 
 If you're hiring in recsys or ML: happy to walk through it.
 

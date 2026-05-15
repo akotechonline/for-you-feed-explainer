@@ -87,3 +87,7 @@ It's perfect here. Just don't call it a "production microservice."
 - A short GIF in the README when the dwell slider moves.
 
 None of that is required for the project to be useful today.
+
+---
+
+**Project by [@akotechonline](https://github.com/akotechonline)** — [akotechonline@gmail.com](mailto:akotechonline@gmail.com)
