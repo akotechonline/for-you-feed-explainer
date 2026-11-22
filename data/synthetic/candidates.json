@@ -29,7 +29,8 @@
         "mute_author": 0.002,
         "report": 0.001
       },
-      "filter_flags": {}
+      "filter_flags": {},
+      "age_hours": 3
     },
     {
       "post_id": 5002,
@@ -60,7 +61,8 @@
         "mute_author": 0.002,
         "report": 0.001
       },
-      "filter_flags": {}
+      "filter_flags": {},
+      "age_hours": 5
     },
     {
       "post_id": 5003,
@@ -91,13 +93,14 @@
         "mute_author": 0.003,
         "report": 0.001
       },
-      "filter_flags": {}
+      "filter_flags": {},
+      "age_hours": 9
     },
     {
       "post_id": 5004,
       "author_id": 2006,
       "author_handle": "@sports_pulse",
-      "text": "Final seconds highlight reel — unbelievable buzzer beater.",
+      "text": "Final seconds highlight reel \u2014 unbelievable buzzer beater.",
       "source": "phoenix",
       "in_network": false,
       "video_duration_ms": 45000,
@@ -122,7 +125,8 @@
         "mute_author": 0.004,
         "report": 0.002
       },
-      "filter_flags": {}
+      "filter_flags": {},
+      "age_hours": 2
     },
     {
       "post_id": 5005,
@@ -153,13 +157,14 @@
         "mute_author": 0.003,
         "report": 0.001
       },
-      "filter_flags": {}
+      "filter_flags": {},
+      "age_hours": 6
     },
     {
       "post_id": 5006,
       "author_id": 2002,
       "author_handle": "@tech_builder",
-      "text": "We open-sourced our candidate pipeline framework — composable sources, filters, scorers.",
+      "text": "We open-sourced our candidate pipeline framework \u2014 composable sources, filters, scorers.",
       "source": "thunder",
       "in_network": true,
       "video_duration_ms": null,
@@ -184,7 +189,8 @@
         "mute_author": 0.002,
         "report": 0.001
       },
-      "filter_flags": {}
+      "filter_flags": {},
+      "age_hours": 4
     },
     {
       "post_id": 5007,
@@ -215,13 +221,14 @@
         "mute_author": 0.35,
         "report": 0.19
       },
-      "filter_flags": {}
+      "filter_flags": {},
+      "age_hours": 1
     },
     {
       "post_id": 5008,
       "author_id": 2008,
       "author_handle": "@seen_already",
-      "text": "You already saw this post — should be filtered.",
+      "text": "You already saw this post \u2014 should be filtered.",
       "source": "phoenix",
       "in_network": false,
       "video_duration_ms": null,
@@ -246,13 +253,14 @@
         "mute_author": 0.001,
         "report": 0.001
       },
-      "filter_flags": {"previously_seen": true}
+      "filter_flags": {},
+      "age_hours": 7
     },
     {
       "post_id": 5009,
       "author_id": 2009,
       "author_handle": "@served_this_session",
-      "text": "Served earlier in this session — filter candidate.",
+      "text": "Served earlier in this session \u2014 filter candidate.",
       "source": "thunder",
       "in_network": true,
       "video_duration_ms": null,
@@ -277,13 +285,14 @@
         "mute_author": 0.001,
         "report": 0.001
       },
-      "filter_flags": {"previously_served": true}
+      "filter_flags": {},
+      "age_hours": 2
     },
     {
       "post_id": 5010,
       "author_id": 900001,
       "author_handle": "@alex_synthetic",
-      "text": "My own post — self-tweet filter should remove this.",
+      "text": "My own post \u2014 self-tweet filter should remove this.",
       "source": "thunder",
       "in_network": true,
       "video_duration_ms": null,
@@ -308,13 +317,14 @@
         "mute_author": 0.0,
         "report": 0.0
       },
-      "filter_flags": {"self_post": true}
+      "filter_flags": {},
+      "age_hours": 1
     },
     {
       "post_id": 5011,
       "author_id": 2010,
       "author_handle": "@spam_account",
-      "text": "Buy followers now — crypto scam guaranteed returns!!!",
+      "text": "Buy followers now \u2014 crypto scam guaranteed returns!!!",
       "source": "phoenix",
       "in_network": false,
       "video_duration_ms": null,
@@ -339,7 +349,10 @@
         "mute_author": 0.2,
         "report": 0.45
       },
-      "filter_flags": {"muted_keyword": true, "vf_spam": true}
+      "filter_flags": {
+        "vf_spam": true
+      },
+      "age_hours": 12
     },
     {
       "post_id": 5012,
@@ -370,7 +383,139 @@
         "mute_author": 0.002,
         "report": 0.001
       },
-      "filter_flags": {}
+      "filter_flags": {},
+      "age_hours": 3
+    },
+    {
+      "post_id": 5006,
+      "author_id": 2002,
+      "author_handle": "@tech_builder",
+      "text": "We open-sourced our candidate pipeline framework \u2014 composable sources, filters, scorers.",
+      "source": "phoenix",
+      "in_network": true,
+      "video_duration_ms": null,
+      "predictions": {
+        "favorite": 0.59,
+        "reply": 0.21,
+        "repost": 0.35,
+        "quote": 0.12,
+        "click": 0.51,
+        "profile_click": 0.24,
+        "photo_expand": 0.15,
+        "video_view": 0.0,
+        "share": 0.16,
+        "share_via_dm": 0.09,
+        "share_via_copy_link": 0.06,
+        "dwell": 0.54,
+        "quoted_click": 0.0,
+        "dwell_time": 3.2,
+        "follow_author": 0.08,
+        "not_interested": 0.025,
+        "block_author": 0.001,
+        "mute_author": 0.002,
+        "report": 0.001
+      },
+      "filter_flags": {},
+      "age_hours": 4
+    },
+    {
+      "post_id": 5013,
+      "author_id": 2099,
+      "author_handle": "@blocked_account",
+      "text": "Hot take from an account you blocked last month.",
+      "source": "phoenix",
+      "in_network": false,
+      "video_duration_ms": null,
+      "predictions": {
+        "favorite": 0.62,
+        "reply": 0.2,
+        "repost": 0.25,
+        "quote": 0.12,
+        "click": 0.51,
+        "profile_click": 0.24,
+        "photo_expand": 0.15,
+        "video_view": 0.0,
+        "share": 0.16,
+        "share_via_dm": 0.09,
+        "share_via_copy_link": 0.06,
+        "dwell": 0.5,
+        "quoted_click": 0.0,
+        "dwell_time": 3.5,
+        "follow_author": 0.08,
+        "not_interested": 0.025,
+        "block_author": 0.05,
+        "mute_author": 0.002,
+        "report": 0.001
+      },
+      "filter_flags": {},
+      "age_hours": 4
+    },
+    {
+      "post_id": 5014,
+      "author_id": 2011,
+      "author_handle": "@giveaway_farm",
+      "text": "Repost to win a free phone!!! 1000 winners today only",
+      "source": "phoenix",
+      "in_network": false,
+      "video_duration_ms": null,
+      "predictions": {
+        "favorite": 0.7,
+        "reply": 0.3,
+        "repost": 0.65,
+        "quote": 0.1,
+        "click": 0.6,
+        "profile_click": 0.24,
+        "photo_expand": 0.15,
+        "video_view": 0.0,
+        "share": 0.3,
+        "share_via_dm": 0.09,
+        "share_via_copy_link": 0.06,
+        "dwell": 0.4,
+        "quoted_click": 0.0,
+        "dwell_time": 2.0,
+        "follow_author": 0.2,
+        "not_interested": 0.05,
+        "block_author": 0.01,
+        "mute_author": 0.002,
+        "report": 0.01
+      },
+      "filter_flags": {
+        "vf_spam": true
+      },
+      "age_hours": 2
+    },
+    {
+      "post_id": 5015,
+      "author_id": 2002,
+      "author_handle": "@tech_builder",
+      "text": "Last week: our candidate pipeline hit 1M requests per second.",
+      "source": "thunder",
+      "in_network": true,
+      "video_duration_ms": null,
+      "predictions": {
+        "favorite": 0.66,
+        "reply": 0.15,
+        "repost": 0.3,
+        "quote": 0.12,
+        "click": 0.51,
+        "profile_click": 0.24,
+        "photo_expand": 0.15,
+        "video_view": 0.0,
+        "share": 0.16,
+        "share_via_dm": 0.09,
+        "share_via_copy_link": 0.06,
+        "dwell": 0.55,
+        "quoted_click": 0.0,
+        "dwell_time": 3.9,
+        "follow_author": 0.08,
+        "not_interested": 0.025,
+        "block_author": 0.001,
+        "mute_author": 0.002,
+        "report": 0.001
+      },
+      "filter_flags": {},
+      "age_hours": 96
     }
-  ]
+  ],
+  "notes": "Synthetic candidates for the demo. Predictions are hand-written to tell a story, not model output. A post's filter fate comes from the user profile in user.json (seen, served, muted keywords, blocked authors) plus age_hours; only visibility labels (vf_spam) are stored on the post, as they come from a separate safety service."
 }

@@ -1,9 +1,13 @@
 """
 Scoring weights, diversity params, and filter stages extracted from xai-org/x-algorithm.
 
-Production weights are loaded from feature switches (see ranking_scorer.rs); the
-`params` crate is not in the public release. ACTION_WEIGHTS below are illustrative
-defaults for the demo — same formula as home-mixer/scorers/weighted_scorer.rs.
+Line references point to commit 0bfc279 (15 May 2026), the version this project traces:
+https://github.com/xai-org/x-algorithm/tree/0bfc279
+
+Production weights are loaded from feature switches (see ranking_scorer.rs); their values
+are not in the public release. ACTION_WEIGHTS below are illustrative defaults for the
+demo, plugged into the same formula as home-mixer/scorers/weighted_scorer.rs. The
+diversity decay/floor and OON factor are demo values for the same reason.
 """
 
 from __future__ import annotations
@@ -11,7 +15,7 @@ from __future__ import annotations
 from dataclasses import dataclass
 from typing import Final
 
-# --- Action weights (home-mixer/scorers/weighted_scorer.rs:44-67) ---
+# --- Action weights: formula from weighted_scorer.rs:44-67; weights are demo values ---
 # Formula: combined = sum(P(action_i) * weight_i), then offset_score()
 
 ACTION_WEIGHTS: Final[dict[str, float]] = {
@@ -49,11 +53,14 @@ NEGATIVE_SCORES_OFFSET: Final[float] = 0.0
 
 MIN_VIDEO_DURATION_MS: Final[int] = 3000
 
-# --- Author diversity (home-mixer/scorers/author_diversity_scorer.rs:29-30) ---
+# --- AgeFilter threshold (params::MAX_POST_AGE; demo value) ---
+MAX_POST_AGE_HOURS: Final[int] = 48
+
+# --- Author diversity: formula from author_diversity_scorer.rs:29-30; decay/floor are demo values ---
 AUTHOR_DIVERSITY_DECAY: Final[float] = 0.7
 AUTHOR_DIVERSITY_FLOOR: Final[float] = 0.3
 
-# --- Out-of-network penalty (home-mixer/scorers/oon_scorer.rs:20-22) ---
+# --- Out-of-network factor: applied in oon_scorer.rs:20-22; the value is a demo value ---
 OON_WEIGHT_FACTOR: Final[float] = 0.85
 
 # --- Pre-scoring filters (home-mixer/candidate_pipeline/phoenix_candidate_pipeline.rs:274-289) ---
